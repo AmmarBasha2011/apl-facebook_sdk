@@ -1,0 +1,20 @@
+{
+  "name": "facebook_sdk",
+  "package": "facebook-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة facebook_sdk — مكتبة facebook للغة APL للغة APL",
+  "description": "مكتبة facebook للغة APL. كلمات عربية للغة APL تلف حزمة facebook.",
+  "entry": "facebook_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "facebook-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "facebook_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-facebook_sdk"
+}
